@@ -42,7 +42,9 @@ class EmotionDetectorRouteTests(unittest.TestCase):
             )
 
         self.assertEqual(response.status_code, 400)
-        self.assertEqual(response.get_data(as_text=True), "نص غير صالح! يرجى المحاولة مرة أخرى!")
+        self.assertEqual(
+            response.get_data(as_text=True), "Invalid text! Please try again!"
+        )
         detector.assert_called_once_with("")
 
     @patch("server.emotion_detector")

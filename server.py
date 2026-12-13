@@ -33,7 +33,7 @@ def detect_emotion():
 
     dominant_emotion = result["dominant_emotion"]
     if dominant_emotion is None:
-        return "نص غير صالح! يرجى المحاولة مرة أخرى!", 400
+        return "Invalid text! Please try again!", 400
 
     return (
         "For the given statement, the system response is "

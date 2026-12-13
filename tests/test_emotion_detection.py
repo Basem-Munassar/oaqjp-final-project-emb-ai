@@ -48,7 +48,7 @@ class EmotionDetectorTests(unittest.TestCase):
             '"fear": 0.02, "joy": 0.9, "sadness": 0.06}}]}'
         )
         post.return_value = response
-        phrase = "أنا سعيد جدًا لأنني أفعل هذا"
+        phrase = "I am so happy that I am doing this"
 
         result = emotion_detector(phrase)
 
@@ -66,7 +66,7 @@ class EmotionDetectorTests(unittest.TestCase):
             '"fear": 0.05, "joy": 0.02, "sadness": 0.12}}]}'
         )
         post.return_value = response
-        phrase = "أكره العمل لساعات طويلة"
+        phrase = "I hate working long hours"
 
         result = emotion_detector(phrase)
 
